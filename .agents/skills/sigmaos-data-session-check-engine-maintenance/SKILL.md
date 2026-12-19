@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-session-check-engine-maintenance
-description: Maintain SigmaOS-data-session-check-engine (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-data-session-check-engine (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-data-session-check-engine Maintenance & Parity Skill
