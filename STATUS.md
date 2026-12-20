@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** > Data Science Tools — Session Check Engine — Data science and analytics integration. Part of the SigmaOS ecosystem.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-data-session-check-engine` · Version `0.1.0` · Kind `user_management` · Category `User Management`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
