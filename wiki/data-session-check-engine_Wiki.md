@@ -1,6 +1,6 @@
 # SigmaOS-data-session-check-engine Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+> Data Science Tools — Session Check Engine — Data science and analytics integration. Part of the SigmaOS ecosystem
 
 ## Component contract
 
