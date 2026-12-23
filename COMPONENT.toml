@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Execution-plan engine + CLI — ordered validated steps, fail-fast run (add/list/validate/run/clear/stats)"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
